@@ -1,0 +1,9 @@
+{
+  "baseline": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+  "patch_sha256": "b128078916fbaa4caf6e4cd46263f9824bdc43a83d7baf6fe2ffb39dc65da692",
+  "patch_clean_for": [
+    "baseline",
+    "candidate"
+  ],
+  "improved_area": "diagnostics compile only"
+}

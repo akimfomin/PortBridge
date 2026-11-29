@@ -1,0 +1,48 @@
+{
+  "baseline": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+  "nvidia_1800_independent_three_way_slices": [
+    {
+      "head": "fc6558960dcab332e2cd8d32288c8e630f7a69c1",
+      "changed_files": [
+        "crates/victory-gpu/src/draw.rs"
+      ],
+      "status": "conflict",
+      "conflicts": [
+        "crates/victory-gpu/src/draw.rs"
+      ]
+    },
+    {
+      "head": "0c176d6d38bf2fcdfcc0a0cc5bb7be5b9f79f6b1",
+      "changed_files": [
+        "crates/victory-gpu/src/host/card_steps.rs"
+      ],
+      "status": "conflict",
+      "conflicts": [
+        "crates/victory-gpu/src/host/card_steps.rs"
+      ]
+    },
+    {
+      "head": "a28b992348c473807f8f16493489433427745eed",
+      "changed_files": [
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/shadow.rs"
+      ],
+      "status": "conflict",
+      "conflicts": [
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/shadow.rs"
+      ]
+    },
+    {
+      "head": "ddd4e4ac6e5706679a5df587102e2aee7103b04d",
+      "changed_files": [
+        "crates/victory-gpu/src/shadow.rs",
+        "crates/victory-gpu/src/shadow/title_allocation_tests.rs"
+      ],
+      "status": "conflict",
+      "conflicts": [
+        "crates/victory-gpu/src/shadow.rs"
+      ]
+    }
+  ]
+}

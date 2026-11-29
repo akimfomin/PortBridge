@@ -1,0 +1,36 @@
+{
+  "base": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+  "donor": "c2ed6561ed02ce1382a7bc7b53f7e1b7b02f3985",
+  "donor_base": "4d98ca87339d7d75d1df53602b237896963fe89c",
+  "changed_files": [
+    "crates/victory-gpu/src/descriptor.rs",
+    "crates/victory-gpu/src/descriptor/host.rs",
+    "crates/victory-gpu/src/host/card_steps.rs",
+    "crates/victory-gpu/src/shadow.rs"
+  ],
+  "patch_sha256": "69e7113b60e8dbfc4bfc0f91e193ca7ec87bb526216c8164a399d3ec5b44f01d",
+  "copies": [
+    {
+      "variant": "baseline",
+      "upstream_trial_tree": "1503632ff3c9bdce19b83e61459f0ada745f8bed",
+      "licensed_files": 351,
+      "excluded_count": 1,
+      "restricted_BCPack_blob_downloaded_for_this_copy": false,
+      "synthetic_BCPack_placeholder": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "variant": "candidate",
+      "upstream_trial_tree": "c1c7110078bfc59f0a0bbe3786d3d15ff30d556d",
+      "licensed_files": 351,
+      "excluded_count": 1,
+      "restricted_BCPack_blob_downloaded_for_this_copy": false,
+      "synthetic_BCPack_placeholder": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

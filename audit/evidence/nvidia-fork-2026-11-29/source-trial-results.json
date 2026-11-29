@@ -1,0 +1,958 @@
+{
+  "destination": "trustno1-coder/VIctory-NVIDIA",
+  "baseline": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+  "source_trials": [
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1562",
+      "pr": 1562,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "36321ad0a6379c893d7fe23ccbc75456351de7a0",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "923e38cc8c92cd1c42090076382138538f2bb487",
+      "files": [
+        "crates/victory-gpu/src/ahead.rs",
+        "crates/victory-gpu/src/descriptor/host.rs",
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/pool.rs",
+        "crates/victory-gpu/src/resource.rs",
+        "crates/victory-gpu/src/texture/ahead.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/ahead.rs:121",
+        "error: crates/victory-gpu/src/ahead.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/descriptor/host.rs:1394",
+        "error: crates/victory-gpu/src/descriptor/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pool.rs:25",
+        "error: crates/victory-gpu/src/pool.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/resource.rs:1323",
+        "error: crates/victory-gpu/src/resource.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1794",
+      "pr": 1794,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "ab574d0873d2732ef48a27a0f2454ffb153f537f",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "closed",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "files": [
+        "apps/victory/src/play.rs",
+        "apps/victory/src/run.rs",
+        "crates/victory-gpu/src/ahead.rs",
+        "crates/victory-gpu/src/descriptor.rs",
+        "crates/victory-gpu/src/descriptor/host.rs",
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/host/card_steps.rs",
+        "crates/victory-gpu/src/host/torn.rs",
+        "crates/victory-gpu/src/list.rs",
+        "crates/victory-gpu/src/pipeline.rs",
+        "crates/victory-gpu/src/pipeline/known.rs",
+        "crates/victory-gpu/src/pipeline/library.rs",
+        "crates/victory-gpu/src/pipeline/make.rs",
+        "crates/victory-gpu/src/pool.rs",
+        "crates/victory-gpu/src/residency.rs",
+        "crates/victory-gpu/src/resource.rs",
+        "crates/victory-gpu/src/shader_cache.rs",
+        "crates/victory-gpu/src/texture/ahead.rs",
+        "crates/victory-hle/src/modules/dstorage.rs",
+        "crates/victory-pipeline/src/cache.rs",
+        "crates/victory-shader/src/emit/folded_tests.rs",
+        "crates/victory-shader/src/emit/intersect.rs",
+        "crates/victory-shader/src/emit/lds.rs",
+        "crates/victory-shader/src/emit/lower.rs",
+        "crates/victory-shader/src/emit/mod.rs",
+        "crates/victory-shader/src/fold.rs",
+        "crates/victory-shader/src/gfx10/fields.rs",
+        "crates/victory-shader/src/gfx10/mod.rs",
+        "crates/victory-shader/src/io.rs",
+        "crates/victory-shader/src/ir.rs",
+        "crates/victory-shader/src/lib.rs",
+        "crates/victory-shader/src/resource.rs",
+        "scripts/play-foxhound.ps1"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: apps/victory/src/play.rs:89",
+        "error: apps/victory/src/play.rs: patch does not apply",
+        "error: patch failed: apps/victory/src/run.rs:126",
+        "error: apps/victory/src/run.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/ahead.rs:121",
+        "error: crates/victory-gpu/src/ahead.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/descriptor.rs:1752",
+        "error: crates/victory-gpu/src/descriptor.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/descriptor/host.rs:1254",
+        "error: crates/victory-gpu/src/descriptor/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/draw.rs:1066",
+        "error: crates/victory-gpu/src/draw.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1759",
+      "pr": 1759,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "26d5f98fc2912574f4b9377c59260942b1990e6f",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "closed",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "files": [
+        "crates/victory-gpu/src/ahead.rs",
+        "crates/victory-gpu/src/descriptor/host.rs",
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/pool.rs",
+        "crates/victory-gpu/src/resource.rs",
+        "crates/victory-gpu/src/texture/ahead.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/ahead.rs:121",
+        "error: crates/victory-gpu/src/ahead.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/descriptor/host.rs:1394",
+        "error: crates/victory-gpu/src/descriptor/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/draw.rs:3717",
+        "error: crates/victory-gpu/src/draw.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/host.rs:1330",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pool.rs:25",
+        "error: crates/victory-gpu/src/pool.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/resource.rs:1323",
+        "error: crates/victory-gpu/src/resource.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1800",
+      "pr": 1800,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "ddd4e4ac6e5706679a5df587102e2aee7103b04d",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "files": [
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/host/card_steps.rs",
+        "crates/victory-gpu/src/shadow.rs",
+        "crates/victory-gpu/src/shadow/title_allocation_tests.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/draw.rs:56",
+        "error: crates/victory-gpu/src/draw.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/host.rs:9271",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/host/card_steps.rs:606",
+        "error: crates/victory-gpu/src/host/card_steps.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/shadow.rs:1900",
+        "error: crates/victory-gpu/src/shadow.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1805",
+      "pr": 1805,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "a33b427ba6f524aeedff95d57741c555aac889b7",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "closed",
+      "github_merged": true,
+      "merge_commit": "c146c120221088a4d2501f464a9e01b51a7ffc69",
+      "head_in_destination": true,
+      "merge_commit_in_destination": true,
+      "status": "in-main"
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1570",
+      "pr": 1570,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "2c3af0f5734ff4d0d00a6d4bc13896738e17a58d",
+      "reported_base": "e1f2eb60492d94dd0230606b453ba82b34e1b98d",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "e1f2eb60492d94dd0230606b453ba82b34e1b98d",
+      "files": [
+        "apps/victory/src/play.rs",
+        "apps/victory/src/run.rs",
+        "crates/victory-gpu/src/host/menu.rs",
+        "crates/victory-hle/src/lib.rs",
+        "crates/victory-hle/src/modules/gameinput.rs",
+        "crates/victory-hle/src/modules/lifecycle.rs",
+        "crates/victory-hle/src/mousehook.rs",
+        "crates/victory-loader/src/callhook.rs",
+        "crates/victory-loader/src/lib.rs",
+        "crates/victory-loader/src/tls.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: apps/victory/src/play.rs:145",
+        "error: apps/victory/src/play.rs: patch does not apply",
+        "error: patch failed: apps/victory/src/run.rs:393",
+        "error: apps/victory/src/run.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/host/menu.rs:165",
+        "error: crates/victory-gpu/src/host/menu.rs: patch does not apply",
+        "error: patch failed: crates/victory-hle/src/lib.rs:18",
+        "error: crates/victory-hle/src/lib.rs: patch does not apply",
+        "error: patch failed: crates/victory-hle/src/modules/gameinput.rs:14",
+        "error: crates/victory-hle/src/modules/gameinput.rs: patch does not apply",
+        "error: patch failed: crates/victory-hle/src/modules/lifecycle.rs:289",
+        "error: crates/victory-hle/src/modules/lifecycle.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1739",
+      "pr": 1739,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "e5fe5159e68adba109065a0826a7fa626cc1e422",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "files": [
+        "apps/victory/src/play.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/host/keys.rs",
+        "crates/victory-gpu/src/host/menu.rs",
+        "crates/victory-gpu/src/keymap.rs",
+        "crates/victory-gpu/src/lib.rs",
+        "crates/victory-hle/src/modules/gameinput.rs",
+        "crates/victory-hle/src/modules/lifecycle.rs",
+        "crates/victory-hle/src/modules/mnk.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: apps/victory/src/play.rs:145",
+        "error: apps/victory/src/play.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/host.rs:4416",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/host/menu.rs:159",
+        "error: crates/victory-gpu/src/host/menu.rs: patch does not apply",
+        "error: patch failed: crates/victory-hle/src/modules/gameinput.rs:69",
+        "error: crates/victory-hle/src/modules/gameinput.rs: patch does not apply",
+        "error: patch failed: crates/victory-hle/src/modules/lifecycle.rs:288",
+        "error: crates/victory-hle/src/modules/lifecycle.rs: patch does not apply",
+        "error: patch failed: crates/victory-hle/src/modules/mnk.rs:1",
+        "error: crates/victory-hle/src/modules/mnk.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1791",
+      "pr": 1791,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "acda8cce5a9624d78a907fb8b869d55cb4b3bce9",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "closed",
+      "github_merged": true,
+      "merge_commit": "9d35f86e8042a2b7292df7f44456c4f3956b22b9",
+      "head_in_destination": true,
+      "merge_commit_in_destination": true,
+      "status": "in-main"
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1549",
+      "pr": 1549,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "b7c43265c77262b1dba2d1b3d5c361bf3b4aa765",
+      "reported_base": "d4599073159082b0eba33c711ab25e2977ef3458",
+      "github_state": "closed",
+      "github_merged": false,
+      "merge_commit": "ea3cd1a810824f02706f5477bc2276b59b910562",
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "77df871e53f3cb6d1a0a85ec2930983f44141944",
+      "files": [
+        "apps/victory/src/play.rs",
+        "apps/victory/src/run.rs",
+        "crates/victory-core/src/lib.rs",
+        "crates/victory-core/src/pad.rs",
+        "crates/victory-formats/src/gfx.rs",
+        "crates/victory-formats/src/lib.rs",
+        "crates/victory-game/Cargo.toml",
+        "crates/victory-game/src/lib.rs",
+        "crates/victory-game/src/prompts.rs",
+        "crates/victory-game/src/prompts/font.rs",
+        "crates/victory-game/src/prompts/hook.rs",
+        "crates/victory-hle/Cargo.toml",
+        "crates/victory-hle/src/modules/gameinput.rs",
+        "crates/victory-hle/src/modules/lifecycle.rs",
+        "crates/victory-hle/src/modules/mnk.rs",
+        "crates/victory-loader/src/lib.rs",
+        "crates/victory-loader/src/tls.rs",
+        "crates/victory-loader/src/windows.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: apps/victory/src/play.rs:142",
+        "error: apps/victory/src/play.rs: patch does not apply",
+        "error: patch failed: apps/victory/src/run.rs:176",
+        "error: apps/victory/src/run.rs: patch does not apply",
+        "error: patch failed: crates/victory-core/src/lib.rs:4",
+        "error: crates/victory-core/src/lib.rs: patch does not apply",
+        "error: crates/victory-core/src/pad.rs: already exists in index",
+        "error: crates/victory-formats/src/gfx.rs: already exists in index",
+        "error: patch failed: crates/victory-formats/src/lib.rs:1",
+        "error: crates/victory-formats/src/lib.rs: patch does not apply",
+        "error: patch failed: crates/victory-game/Cargo.toml:9",
+        "error: crates/victory-game/Cargo.toml: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1015",
+      "pr": 1015,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "733320947fcf84aacde0a50e9fde96181f807f90",
+      "reported_base": "923e38cc8c92cd1c42090076382138538f2bb487",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "923e38cc8c92cd1c42090076382138538f2bb487",
+      "files": [
+        "crates/victory-gpu/src/pipeline/library.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/pipeline/library.rs:48",
+        "error: crates/victory-gpu/src/pipeline/library.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1017",
+      "pr": 1017,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "52a4c6f6f43b2d831084b072924c9da01ac896fe",
+      "reported_base": "63b902fe1720a5188ee79d94a88c8de0470f6349",
+      "github_state": "closed",
+      "github_merged": true,
+      "merge_commit": "327da4d0dd3f201ed71c4cb6cb48bdbe1ee809fc",
+      "head_in_destination": true,
+      "merge_commit_in_destination": true,
+      "status": "in-main"
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1018",
+      "pr": 1018,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "c100068f09fd19e0be3f0d7452e2bec208d04444",
+      "reported_base": "63b902fe1720a5188ee79d94a88c8de0470f6349",
+      "github_state": "closed",
+      "github_merged": false,
+      "merge_commit": "87afffc59a3f3d3c49b84beafd3f8cb8031a09d8",
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "63b902fe1720a5188ee79d94a88c8de0470f6349",
+      "files": [
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/resource.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/draw.rs:503",
+        "error: crates/victory-gpu/src/draw.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/host.rs:1750",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/resource.rs:4816",
+        "error: crates/victory-gpu/src/resource.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1561",
+      "pr": 1561,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "c2ed6561ed02ce1382a7bc7b53f7e1b7b02f3985",
+      "reported_base": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+      "github_state": "open",
+      "github_merged": null,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "4d98ca87339d7d75d1df53602b237896963fe89c",
+      "files": [
+        "crates/victory-gpu/src/descriptor.rs",
+        "crates/victory-gpu/src/descriptor/host.rs",
+        "crates/victory-gpu/src/host/card_steps.rs",
+        "crates/victory-gpu/src/shadow.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "source-patch-clean"
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1887",
+      "pr": 1887,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "status": "skip",
+      "reason": "public metadata/head unavailable or moved"
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1876",
+      "pr": 1876,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "3c89f5d6ffd4246ea5c66ea4c5bd56c0fc41588f",
+      "reported_base": "568c5e5d2b19f97a9e5562c0e6923581eb6fa360",
+      "github_state": "open",
+      "github_merged": null,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "f9dfb76f284a59738c62b9b1a98461c2eeabeeaa",
+      "files": [
+        "crates/victory-hle/src/modules/mnk.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-hle/src/modules/mnk.rs:131",
+        "error: crates/victory-hle/src/modules/mnk.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1771",
+      "pr": 1771,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "f0c5d597038d786dfe1b47272452e26a97d55c32",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "closed",
+      "github_merged": true,
+      "merge_commit": "5b6d31ecbd5365fb41fe2660858a27858b1b78c5",
+      "head_in_destination": true,
+      "merge_commit_in_destination": true,
+      "status": "in-main"
+    },
+    {
+      "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1772",
+      "pr": 1772,
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "head": "3246d252405c0b5c580a1b0ff01bf977f9ef559a",
+      "reported_base": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "github_state": "closed",
+      "github_merged": true,
+      "merge_commit": "dd8ac7f5e020cf7607ee3d0ce6e652c838a66bf6",
+      "head_in_destination": true,
+      "merge_commit_in_destination": true,
+      "status": "in-main"
+    },
+    {
+      "source": "https://github.com/TaynanGT/Vice-Tay/pull/381",
+      "pr": 381,
+      "repo": "TaynanGT/Vice-Tay",
+      "head": "8d5316c9b516f9fa34524a33cf7a2499d16524fd",
+      "reported_base": "01482583726a74b1683a0fd9c41bb423c48cb760",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "01482583726a74b1683a0fd9c41bb423c48cb760",
+      "files": [
+        "scripts/play.ps1"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: scripts/play.ps1:151",
+        "error: scripts/play.ps1: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/TaynanGT/Vice-Tay/pull/388",
+      "pr": 388,
+      "repo": "TaynanGT/Vice-Tay",
+      "head": "0334d598083f7e8b1015c316f2b60485acbee4f4",
+      "reported_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "01482583726a74b1683a0fd9c41bb423c48cb760",
+      "files": [
+        "crates/victory-gpu/src/host.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/host.rs:9267",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/TaynanGT/Vice-Tay/pull/392",
+      "pr": 392,
+      "repo": "TaynanGT/Vice-Tay",
+      "head": "fb40506b57a894bce665a9873f863dd79d8bbf1c",
+      "reported_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "files": [
+        "crates/victory-gpu/src/shadow.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/shadow.rs:488",
+        "error: crates/victory-gpu/src/shadow.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/TaynanGT/Vice-Tay/pull/394",
+      "pr": 394,
+      "repo": "TaynanGT/Vice-Tay",
+      "head": "2dd2738b5e976de7277a39ef3445e52a782ecf94",
+      "reported_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "github_state": "closed",
+      "github_merged": false,
+      "merge_commit": "443ac6442db7a1fa2559d1722a999842b5016b17",
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "files": [
+        "crates/victory-gpu/src/frame_capture.rs",
+        "crates/victory-gpu/src/framegen.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/lib.rs",
+        "scripts/BenchmarkProcess.cs",
+        "scripts/benchmark.example.json",
+        "scripts/benchmark.ps1",
+        "scripts/measure-frame-capture.ps1",
+        "scripts/play.ps1",
+        "scripts/test-benchmark-process.ps1",
+        "scripts/test-frame-benchmark-runner.ps1",
+        "scripts/test-frame-benchmark.ps1"
+      ],
+      "excluded_path_count": 1,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: crates/victory-gpu/src/framegen.rs: does not exist in index",
+        "error: patch failed: crates/victory-gpu/src/host.rs:4902",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/lib.rs:50",
+        "error: crates/victory-gpu/src/lib.rs: patch does not apply",
+        "error: patch failed: scripts/play.ps1:40",
+        "error: scripts/play.ps1: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/TaynanGT/Vice-Tay/pull/399",
+      "pr": 399,
+      "repo": "TaynanGT/Vice-Tay",
+      "head": "53b6463418f68fb8fbcf222b398d6919e5396b93",
+      "reported_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "files": [
+        "scripts/play.ps1"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: scripts/play.ps1:227",
+        "error: scripts/play.ps1: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/TaynanGT/Vice-Tay/pull/395",
+      "pr": 395,
+      "repo": "TaynanGT/Vice-Tay",
+      "head": "9cacd3db587980cab77a878a4cdb375e0e848000",
+      "reported_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "files": [
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/pipeline.rs",
+        "crates/victory-gpu/src/pipeline/host.rs",
+        "crates/victory-gpu/src/pipeline/library.rs",
+        "crates/victory-gpu/src/pipeline/samplers.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/host.rs:1466",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pipeline.rs:890",
+        "error: crates/victory-gpu/src/pipeline.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pipeline/host.rs:568",
+        "error: crates/victory-gpu/src/pipeline/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pipeline/library.rs:609",
+        "error: crates/victory-gpu/src/pipeline/library.rs: patch does not apply",
+        "error: crates/victory-gpu/src/pipeline/samplers.rs: already exists in index"
+      ]
+    },
+    {
+      "source": "https://github.com/TaynanGT/Vice-Tay/pull/428",
+      "pr": 428,
+      "repo": "TaynanGT/Vice-Tay",
+      "head": "85a3ebffa9eddc709d9c62f6db268bac02a7852a",
+      "reported_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "github_state": "open",
+      "github_merged": null,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "files": [
+        "crates/victory-shader/src/emit/lower.rs",
+        "crates/victory-shader/src/emit/lower/tests.rs",
+        "crates/victory-shader/src/lib.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-shader/src/emit/lower.rs:1931",
+        "error: crates/victory-shader/src/emit/lower.rs: patch does not apply",
+        "error: patch failed: crates/victory-shader/src/emit/lower/tests.rs:1",
+        "error: crates/victory-shader/src/emit/lower/tests.rs: patch does not apply",
+        "error: patch failed: crates/victory-shader/src/lib.rs:26",
+        "error: crates/victory-shader/src/lib.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/LooperSalty/AnyXboxX/pull/574",
+      "pr": 574,
+      "repo": "LooperSalty/AnyXboxX",
+      "head": "3fa09cd0e3ddb145b20abbe6adbef14bce803dbf",
+      "reported_base": "132da61504cc2c2d086796c468a8ace1759aba22",
+      "github_state": "closed",
+      "github_merged": true,
+      "merge_commit": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "132da61504cc2c2d086796c468a8ace1759aba22",
+      "files": [
+        "third_party/victory/crates/victory-gpu/src/host.rs",
+        "third_party/victory/crates/victory-gpu/src/host/lazy_readback.rs",
+        "third_party/victory/crates/victory-gpu/src/inplace.rs",
+        "third_party/victory/crates/victory-gpu/src/land.rs",
+        "third_party/victory/crates/victory-gpu/src/lib.rs",
+        "third_party/victory/crates/victory-gpu/src/shadow.rs",
+        "third_party/victory/crates/victory-gpu/src/watch.rs",
+        "third_party/victory/crates/victory-gpu/src/watch/lazy_back.rs",
+        "third_party/victory/crates/victory-hle/src/modules/dstorage.rs",
+        "third_party/victory/crates/victory-hle/src/modules/files.rs",
+        "third_party/victory/crates/victory-hle/src/modules/files/lazy_io.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/host.rs:5388",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/lib.rs:187",
+        "error: crates/victory-gpu/src/lib.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/shadow.rs:4426",
+        "error: crates/victory-gpu/src/shadow.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/watch.rs:3188",
+        "error: crates/victory-gpu/src/watch.rs: patch does not apply",
+        "error: patch failed: crates/victory-hle/src/modules/files.rs:535",
+        "error: crates/victory-hle/src/modules/files.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/LooperSalty/AnyXboxX/pull/577",
+      "pr": 577,
+      "repo": "LooperSalty/AnyXboxX",
+      "head": "a22501bb03876d207ef15ff6e7561e38102fbd77",
+      "reported_base": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "github_state": "open",
+      "github_merged": false,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "files": [
+        "third_party/victory/crates/victory-gpu/src/compose.rs",
+        "third_party/victory/crates/victory-gpu/src/pipeline.rs",
+        "third_party/victory/crates/victory-gpu/src/pipeline/host.rs",
+        "third_party/victory/crates/victory-gpu/src/pipeline/library.rs",
+        "third_party/victory/crates/victory-gpu/src/pipeline/make.rs",
+        "third_party/victory/crates/victory-gpu/src/pipeline/sampler_order.rs",
+        "third_party/victory/crates/victory-gpu/src/pipeline/sampler_order_library_tests.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/compose.rs:1",
+        "error: crates/victory-gpu/src/compose.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pipeline.rs:920",
+        "error: crates/victory-gpu/src/pipeline.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pipeline/host.rs:594",
+        "error: crates/victory-gpu/src/pipeline/host.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pipeline/library.rs:721",
+        "error: crates/victory-gpu/src/pipeline/library.rs: patch does not apply",
+        "error: patch failed: crates/victory-gpu/src/pipeline/make.rs:604",
+        "error: crates/victory-gpu/src/pipeline/make.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/LooperSalty/AnyXboxX/pull/590",
+      "pr": 590,
+      "repo": "LooperSalty/AnyXboxX",
+      "head": "13fd90fbb24358ac5e925112e79601c46bfa27ad",
+      "reported_base": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "github_state": "open",
+      "github_merged": null,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "files": [
+        "third_party/victory/crates/victory-hle/src/modules/dsp.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-hle/src/modules/dsp.rs:13",
+        "error: crates/victory-hle/src/modules/dsp.rs: patch does not apply"
+      ]
+    },
+    {
+      "source": "https://github.com/LooperSalty/AnyXboxX/pull/591",
+      "pr": 591,
+      "repo": "LooperSalty/AnyXboxX",
+      "head": "7329e82e4e6b022887eee55429b1a76a69678ef4",
+      "reported_base": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "github_state": "open",
+      "github_merged": null,
+      "merge_commit": null,
+      "head_in_destination": false,
+      "merge_commit_in_destination": false,
+      "patch_base": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "files": [
+        "third_party/victory/crates/victory-gpu/src/host.rs"
+      ],
+      "excluded_path_count": 0,
+      "status": "context-conflict",
+      "conflict_excerpt": [
+        "error: patch failed: crates/victory-gpu/src/host.rs:671",
+        "error: crates/victory-gpu/src/host.rs: patch does not apply"
+      ]
+    }
+  ],
+  "stack_trials": [
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1562
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1562
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1015
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1015
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1018
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1018
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1570
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1739
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1739
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1570
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        },
+        {
+          "repo": "TaynanGT/Vice-Tay",
+          "pr": 392
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "TaynanGT/Vice-Tay",
+          "pr": 392
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1800
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1562
+        },
+        {
+          "repo": "LooperSalty/AnyXboxX",
+          "pr": 574
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    },
+    {
+      "order": [
+        {
+          "repo": "LooperSalty/AnyXboxX",
+          "pr": 574
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "pr": 1562
+        }
+      ],
+      "steps": [
+        "base-context-unready"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1078 @@
+[
+  {
+    "project": "VIctory-NVIDIA",
+    "repository": "trustno1-coder/VIctory-NVIDIA",
+    "branch": "refs/heads/main",
+    "revision": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+    "latest_updated_pulls": [
+      {
+        "number": 1561,
+        "head": "c2ed6561ed02ce1382a7bc7b53f7e1b7b02f3985",
+        "state": "open",
+        "updated": "2026-11-29T08:30:42Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1561"
+      },
+      {
+        "number": 1887,
+        "head": "1267309bcf7757ea6df4958b58bb484b33bffd3a",
+        "state": "open",
+        "updated": "2026-11-29T08:28:35Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1887"
+      },
+      {
+        "number": 1876,
+        "head": "3c89f5d6ffd4246ea5c66ea4c5bd56c0fc41588f",
+        "state": "open",
+        "updated": "2026-11-29T08:28:34Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1876"
+      },
+      {
+        "number": 1847,
+        "head": "47f0caa9197e55b42c243149083a6cf7369fbce2",
+        "state": "open",
+        "updated": "2026-11-29T08:28:33Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1847"
+      },
+      {
+        "number": 1818,
+        "head": "509a145228a8fe9f4646c0192256356a4cb72a97",
+        "state": "open",
+        "updated": "2026-11-29T08:28:32Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1818"
+      },
+      {
+        "number": 1816,
+        "head": "6ff3e48b92899fc1497a1cc89cf634d521d86563",
+        "state": "open",
+        "updated": "2026-11-29T08:28:31Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1816"
+      },
+      {
+        "number": 1780,
+        "head": "1846bac94719b812db85387185477c9dcc9eb6b3",
+        "state": "open",
+        "updated": "2026-11-29T08:28:30Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1780"
+      },
+      {
+        "number": 1776,
+        "head": "881e1190616367a1a1de248cd6d4d983716e2e51",
+        "state": "open",
+        "updated": "2026-11-29T08:28:29Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1776"
+      },
+      {
+        "number": 1756,
+        "head": "9fac9b468a0ba25cd247590d843cd6a28e8a813b",
+        "state": "open",
+        "updated": "2026-11-29T08:28:28Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1756"
+      },
+      {
+        "number": 1753,
+        "head": "25786e023522749d64fa151dd05334f34cbebd65",
+        "state": "open",
+        "updated": "2026-11-29T08:28:27Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1753"
+      },
+      {
+        "number": 2049,
+        "head": "eb5e52bb8e5169b7db370e6a1be47091c48b0e20",
+        "state": "open",
+        "updated": "2026-11-29T08:28:24Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2049"
+      },
+      {
+        "number": 1746,
+        "head": "56c8746b22ddd0cd185115bec4c73a0adadb3a3f",
+        "state": "open",
+        "updated": "2026-11-29T08:28:24Z",
+        "source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1746"
+      }
+    ]
+  },
+  {
+    "project": "AnyXboxX",
+    "repository": "LooperSalty/AnyXboxX",
+    "branch": "refs/heads/main",
+    "revision": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+    "latest_updated_pulls": [
+      {
+        "number": 591,
+        "head": "7329e82e4e6b022887eee55429b1a76a69678ef4",
+        "state": "open",
+        "updated": "2026-11-28T22:55:33Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/591"
+      },
+      {
+        "number": 563,
+        "head": "9fc0fd8200c7b1d6e2a2a566b5c4d6e89709943d",
+        "state": "closed",
+        "updated": "2026-11-28T18:47:12Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/563"
+      },
+      {
+        "number": 590,
+        "head": "13fd90fbb24358ac5e925112e79601c46bfa27ad",
+        "state": "open",
+        "updated": "2026-11-28T16:52:13Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/590"
+      },
+      {
+        "number": 589,
+        "head": "405dce9cca90ddc734f62bce712ef933007ad36c",
+        "state": "open",
+        "updated": "2026-11-28T16:52:08Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/589"
+      },
+      {
+        "number": 588,
+        "head": "00f9046d2b313f8b0a465167528ac842519e174e",
+        "state": "open",
+        "updated": "2026-11-28T16:52:04Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/588"
+      },
+      {
+        "number": 585,
+        "head": "eff53c9923f87206363ce5ac006ede416e395465",
+        "state": "open",
+        "updated": "2026-11-28T16:37:45Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/585"
+      },
+      {
+        "number": 587,
+        "head": "79b016227c0326d188fedcf38e9b53af8992bf7b",
+        "state": "open",
+        "updated": "2026-11-28T16:37:24Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/587"
+      },
+      {
+        "number": 586,
+        "head": "b4d601ddf183c614477ccbade30d71640a80679f",
+        "state": "open",
+        "updated": "2026-11-28T16:36:57Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/586"
+      },
+      {
+        "number": 506,
+        "head": "61cb82ee610487980d443ce50b3454cc0b02e25a",
+        "state": "closed",
+        "updated": "2026-11-28T15:49:54Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/506"
+      },
+      {
+        "number": 584,
+        "head": "423207923bccf944b6098225a6376e537ae0f8b7",
+        "state": "open",
+        "updated": "2026-11-28T15:22:30Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/584"
+      },
+      {
+        "number": 577,
+        "head": "a22501bb03876d207ef15ff6e7561e38102fbd77",
+        "state": "open",
+        "updated": "2026-11-28T15:22:24Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/577"
+      },
+      {
+        "number": 581,
+        "head": "5d9193399a90d3b576e64859e8a4346326bedf75",
+        "state": "open",
+        "updated": "2026-11-28T12:54:15Z",
+        "source": "https://github.com/LooperSalty/AnyXboxX/pull/581"
+      }
+    ]
+  },
+  {
+    "project": "Vice-Tay",
+    "repository": "TaynanGT/Vice-Tay",
+    "branch": "refs/heads/main",
+    "revision": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+    "latest_updated_pulls": [
+      {
+        "number": 430,
+        "head": "7addc8c005673478d2f95bc60935359be70fbe3d",
+        "state": "open",
+        "updated": "2026-11-29T00:38:23Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/430"
+      },
+      {
+        "number": 431,
+        "head": "8914fdde39426ae27d246a0a95f11ff486d8f73d",
+        "state": "open",
+        "updated": "2026-11-28T23:36:41Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/431"
+      },
+      {
+        "number": 394,
+        "head": "2dd2738b5e976de7277a39ef3445e52a782ecf94",
+        "state": "closed",
+        "updated": "2026-11-28T22:06:28Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/394"
+      },
+      {
+        "number": 428,
+        "head": "85a3ebffa9eddc709d9c62f6db268bac02a7852a",
+        "state": "open",
+        "updated": "2026-11-28T21:47:36Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/428"
+      },
+      {
+        "number": 429,
+        "head": "aaf4d9f69182b64cc65abc5ca43bbda00f710427",
+        "state": "open",
+        "updated": "2026-11-28T21:47:18Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/429"
+      },
+      {
+        "number": 427,
+        "head": "5328cff6ee1f0fd4cb7aa689c8abdec67039bd2b",
+        "state": "closed",
+        "updated": "2026-11-28T21:06:25Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/427"
+      },
+      {
+        "number": 389,
+        "head": "0ae7f36a3cd5d42611111f581aa7a13f0a6a5ea1",
+        "state": "open",
+        "updated": "2026-11-28T21:00:17Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/389"
+      },
+      {
+        "number": 388,
+        "head": "0334d598083f7e8b1015c316f2b60485acbee4f4",
+        "state": "open",
+        "updated": "2026-11-28T21:00:14Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/388"
+      },
+      {
+        "number": 408,
+        "head": "06aaf1bb7c615369a51e8abd945e06d0039dac25",
+        "state": "open",
+        "updated": "2026-11-28T19:14:34Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/408"
+      },
+      {
+        "number": 420,
+        "head": "1be693f40d349ad7212aed356f0e76c11e5287e6",
+        "state": "open",
+        "updated": "2026-11-28T18:48:21Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/420"
+      },
+      {
+        "number": 425,
+        "head": "bf5b517630e66eb18537722ba65c94cad240ac63",
+        "state": "closed",
+        "updated": "2026-11-28T18:33:55Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/425"
+      },
+      {
+        "number": 393,
+        "head": "1b12e6eef2c23f00bdca67d4b11a7e911780078a",
+        "state": "open",
+        "updated": "2026-11-28T18:33:53Z",
+        "source": "https://github.com/TaynanGT/Vice-Tay/pull/393"
+      }
+    ]
+  },
+  {
+    "project": "Continued",
+    "repository": "ProjectLeonida/mandy",
+    "branch": "refs/heads/main",
+    "revision": "54b2a81e95c470c953ddee6177fd6255cbaf041d",
+    "latest_updated_pulls": [
+      {
+        "number": 1907,
+        "head": "1cfb452aad8b7f8f5b08e6152d77d2f67a52cf6a",
+        "state": "open",
+        "updated": "2026-11-29T08:33:52Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/1907"
+      },
+      {
+        "number": 1406,
+        "head": "20ff0e91f006c33d92ea3e2388939f9e23c4044d",
+        "state": "open",
+        "updated": "2026-11-29T08:33:49Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/1406"
+      },
+      {
+        "number": 1726,
+        "head": "df7cf56d1f18fa0d64103db6750148711417c7fc",
+        "state": "open",
+        "updated": "2026-11-29T08:33:48Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/1726"
+      },
+      {
+        "number": 2130,
+        "head": "6d2b626281e27a3946fef2d4c828af476d83784e",
+        "state": "open",
+        "updated": "2026-11-29T08:33:47Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2130"
+      },
+      {
+        "number": 2508,
+        "head": "10f14f6130e8cf4b4014dc9cf93ec05f497caf74",
+        "state": "closed",
+        "updated": "2026-11-29T08:20:16Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2508"
+      },
+      {
+        "number": 2527,
+        "head": "f06577169c4052e6363256896a9b46eb98ffa10f",
+        "state": "closed",
+        "updated": "2026-11-29T08:20:06Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2527"
+      },
+      {
+        "number": 2523,
+        "head": "4d3badfa4e8cf7d299015595109e150ed3351fa1",
+        "state": "closed",
+        "updated": "2026-11-29T08:19:57Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2523"
+      },
+      {
+        "number": 2530,
+        "head": "202786b51e3ae4d90c5ea14e78998d7cefa7900c",
+        "state": "closed",
+        "updated": "2026-11-29T08:19:47Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2530"
+      },
+      {
+        "number": 2392,
+        "head": "7efeede0c04ea1ec47144f7644daf255e1e73f2c",
+        "state": "open",
+        "updated": "2026-11-29T08:18:58Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2392"
+      },
+      {
+        "number": 2208,
+        "head": "2b3a27c49de16a65b5336ee56e6699ffafdca3b7",
+        "state": "closed",
+        "updated": "2026-11-29T08:18:57Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2208"
+      },
+      {
+        "number": 2480,
+        "head": "9f534d3ca48f412eed2ce8324a648dcaeed46728",
+        "state": "open",
+        "updated": "2026-11-29T08:15:54Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2480"
+      },
+      {
+        "number": 2599,
+        "head": "202ad50e5b686a885f7e6e72d55608a5bb0162fd",
+        "state": "closed",
+        "updated": "2026-11-29T08:14:43Z",
+        "source": "https://github.com/ProjectLeonida/mandy/pull/2599"
+      }
+    ]
+  },
+  {
+    "project": "XCL",
+    "repository": "xcl-dev/xcl",
+    "branch": "refs/heads/main",
+    "revision": "d8bd9a38204667f3ca7dd9eeffcc2f1c937b07b0",
+    "latest_updated_pulls": [
+      {
+        "number": 3304,
+        "head": "06f7542727b73ac0a45c69112403d12b3bc622c0",
+        "state": "open",
+        "updated": "2026-11-29T08:31:18Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3304"
+      },
+      {
+        "number": 3319,
+        "head": "ea2aead7aadaa1505eb83c4a92a1832ee51e8baa",
+        "state": "open",
+        "updated": "2026-11-29T08:30:59Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3319"
+      },
+      {
+        "number": 3328,
+        "head": "750ffb255c5dd67fdac56c1b114daffa7f1ebb90",
+        "state": "open",
+        "updated": "2026-11-29T08:30:44Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3328"
+      },
+      {
+        "number": 3327,
+        "head": "bf7f7e8296760f08b7387ab406f1b60814e1db2a",
+        "state": "open",
+        "updated": "2026-11-29T08:29:34Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3327"
+      },
+      {
+        "number": 3276,
+        "head": "43f61224dc6249853c367d8e3693fed5f6e84d31",
+        "state": "open",
+        "updated": "2026-11-29T08:28:27Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3276"
+      },
+      {
+        "number": 2873,
+        "head": "cd1f42261ab6676a140be82e8a2d9c3b8387ff79",
+        "state": "open",
+        "updated": "2026-11-29T08:23:36Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/2873"
+      },
+      {
+        "number": 2856,
+        "head": "a9e51cc4a56de0a61d1e9def7f2b4373e5b8991f",
+        "state": "open",
+        "updated": "2026-11-29T08:23:33Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/2856"
+      },
+      {
+        "number": 2578,
+        "head": "1bcfd76b626c9d84cac881e51149fe9800e45deb",
+        "state": "open",
+        "updated": "2026-11-29T08:23:30Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/2578"
+      },
+      {
+        "number": 3323,
+        "head": "60ee4e99489e47ef497379ccd48b453ac7f8f33e",
+        "state": "open",
+        "updated": "2026-11-29T08:23:11Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3323"
+      },
+      {
+        "number": 2070,
+        "head": "b6b6ad5d7c2b43376c1b27f6cf2361d6ee40974f",
+        "state": "open",
+        "updated": "2026-11-29T08:22:48Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/2070"
+      },
+      {
+        "number": 3192,
+        "head": "ee8bb3d3766cadf7163c1431f4fb72817f640c6f",
+        "state": "open",
+        "updated": "2026-11-29T08:22:41Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3192"
+      },
+      {
+        "number": 3325,
+        "head": "e78fe5d2ccde02bc287eb3407a8798d2714cab91",
+        "state": "open",
+        "updated": "2026-11-29T08:22:33Z",
+        "source": "https://github.com/xcl-dev/xcl/pull/3325"
+      }
+    ]
+  },
+  {
+    "project": "Xbox2Windows",
+    "repository": "R0Y00/Xbox2Windows",
+    "branch": "refs/heads/main",
+    "revision": "5381c8120bafddec1b8b7582b1b62f29655c4e0f",
+    "latest_updated_pulls": [
+      {
+        "number": 3328,
+        "head": "fc0c4c3f440fded2c6bde7d482ba81cd53db6130",
+        "state": "open",
+        "updated": "2026-11-29T08:33:40Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3328"
+      },
+      {
+        "number": 3408,
+        "head": "769472e99bb287ceefd95bae805de4c956f1f77e",
+        "state": "closed",
+        "updated": "2026-11-29T08:33:34Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3408"
+      },
+      {
+        "number": 3374,
+        "head": "d653770ee66d62413cce62b165a2bff930b93f84",
+        "state": "closed",
+        "updated": "2026-11-29T08:32:38Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3374"
+      },
+      {
+        "number": 3362,
+        "head": "c8d4f65a9e6efc624ebcce4339c67b1b4416711a",
+        "state": "open",
+        "updated": "2026-11-29T08:31:42Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3362"
+      },
+      {
+        "number": 3391,
+        "head": "a306c285a28a93ebc48eda0338496cc1ea328ec8",
+        "state": "open",
+        "updated": "2026-11-29T08:31:16Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3391"
+      },
+      {
+        "number": 3415,
+        "head": "e232e475702e867270a51d57423366e64334eb0e",
+        "state": "closed",
+        "updated": "2026-11-29T08:30:40Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3415"
+      },
+      {
+        "number": 3424,
+        "head": "9fde3f70971909a85939262a2c54201891e8aa87",
+        "state": "closed",
+        "updated": "2026-11-29T08:29:38Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3424"
+      },
+      {
+        "number": 3360,
+        "head": "f9871be8dc28218bb4d48639e9532357cbf766b1",
+        "state": "open",
+        "updated": "2026-11-29T08:29:23Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3360"
+      },
+      {
+        "number": 3417,
+        "head": "10d7d41b77d4278d53297b792098ad02811b9988",
+        "state": "open",
+        "updated": "2026-11-29T08:28:46Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3417"
+      },
+      {
+        "number": 3232,
+        "head": "1b3ee66181c59ea4c8cbfa7f4b4cf3ef15175f6b",
+        "state": "closed",
+        "updated": "2026-11-29T08:28:15Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3232"
+      },
+      {
+        "number": 3409,
+        "head": "30de88b6821bd0ec3004163f8433415608864206",
+        "state": "closed",
+        "updated": "2026-11-29T08:28:13Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3409"
+      },
+      {
+        "number": 3435,
+        "head": "710fb44d6b1ffe9b1a39bb6b87858fcf956e069c",
+        "state": "open",
+        "updated": "2026-11-29T08:27:44Z",
+        "source": "https://github.com/R0Y00/Xbox2Windows/pull/3435"
+      }
+    ]
+  },
+  {
+    "project": "VI-BR-PORT",
+    "repository": "edsuuu/VI-BR-PORT",
+    "branch": "refs/heads/main",
+    "revision": "45403cb24e409997b52e5c8cfa03fd8917736cf3",
+    "latest_updated_pulls": [
+      {
+        "number": 11,
+        "head": "86df3f16e5878a2cec1c352b3f323374c1c851f8",
+        "state": "closed",
+        "updated": "2026-11-29T05:16:45Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/11"
+      },
+      {
+        "number": 9,
+        "head": "e2d1202a32457d825c7f5d1aed9ff2924e32a43a",
+        "state": "closed",
+        "updated": "2026-11-29T01:11:32Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/9"
+      },
+      {
+        "number": 23,
+        "head": "e8769833eeca9d76bb8320fa317a85a5064bccaa",
+        "state": "closed",
+        "updated": "2026-11-29T00:10:52Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/23"
+      },
+      {
+        "number": 22,
+        "head": "b2ae4ca4ce797b5cb7ed97864c9da515a3a3b988",
+        "state": "closed",
+        "updated": "2026-11-28T23:28:44Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/22"
+      },
+      {
+        "number": 15,
+        "head": "79af541a2261cf2a6ecd3e9666935c4f31743395",
+        "state": "closed",
+        "updated": "2026-11-28T22:17:46Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/15"
+      },
+      {
+        "number": 17,
+        "head": "9055f680b78dca473c4cb5b384bc7bc10bfd49f4",
+        "state": "closed",
+        "updated": "2026-11-28T22:17:39Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/17"
+      },
+      {
+        "number": 16,
+        "head": "43842fa90fcce56aab30235c4b5303ced62fc1f4",
+        "state": "closed",
+        "updated": "2026-11-28T22:17:37Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/16"
+      },
+      {
+        "number": 8,
+        "head": "9f5a7177a2e4cc8fae698d137cdeb1392e364d92",
+        "state": "closed",
+        "updated": "2026-11-28T19:42:10Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/8"
+      },
+      {
+        "number": 10,
+        "head": "dafab6a38d32a1d137ac58ad0778293ea18f2eb1",
+        "state": "closed",
+        "updated": "2026-11-28T17:50:58Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/10"
+      },
+      {
+        "number": 4,
+        "head": "6a52a47b5a746eae11353a7849d89384ebf70f8f",
+        "state": "closed",
+        "updated": "2026-11-27T14:20:57Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/4"
+      },
+      {
+        "number": 5,
+        "head": "912ba068d9ec7251774376e930d8a2410e463a1a",
+        "state": "closed",
+        "updated": "2026-11-27T14:08:20Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/5"
+      },
+      {
+        "number": 6,
+        "head": "c25ad1d9a16493e211c8107f64c2af373d8a56f5",
+        "state": "closed",
+        "updated": "2026-11-27T12:02:45Z",
+        "source": "https://github.com/edsuuu/VI-BR-PORT/pull/6"
+      }
+    ]
+  },
+  {
+    "project": "Omega",
+    "repository": "NitricAcidDev/VIctory-Omega-Fork",
+    "branch": "refs/heads/Main",
+    "revision": "5b253e4148bc6f1240213aa008e4b5e9715f9c48",
+    "latest_updated_pulls": []
+  },
+  {
+    "project": "Alpha candidate",
+    "repository": "Vk-97/victory-Alpha",
+    "branch": "refs/heads/main",
+    "revision": "ceb9e1f7a0180e61961bfde85d69d24e2dd84b39",
+    "latest_updated_pulls": []
+  },
+  {
+    "project": "Copperframe",
+    "repository": "XaviFortes/VIctory-RDNA",
+    "branch": "refs/heads/main",
+    "revision": "3fcc41e9778e7cd9cc6c9b86c3c42604cfc3aa75",
+    "latest_updated_pulls": [
+      {
+        "number": 3,
+        "head": "730f8e82416a739e33a53ae52b83b4e05a4dfb48",
+        "state": "closed",
+        "updated": "2026-11-29T01:26:43Z",
+        "source": "https://github.com/XaviFortes/VIctory-RDNA/pull/3"
+      },
+      {
+        "number": 4,
+        "head": "3a592a8ed607055d9328c263b80c27d33506a324",
+        "state": "open",
+        "updated": "2026-11-28T21:39:53Z",
+        "source": "https://github.com/XaviFortes/VIctory-RDNA/pull/4"
+      },
+      {
+        "number": 2,
+        "head": "b424c8b93af144a2f4c3730e82f9088589f4daa7",
+        "state": "closed",
+        "updated": "2026-11-27T10:52:20Z",
+        "source": "https://github.com/XaviFortes/VIctory-RDNA/pull/2"
+      },
+      {
+        "number": 1,
+        "head": "c4264a9c320a709df0ce30adfb810135eb65afa7",
+        "state": "closed",
+        "updated": "2026-11-27T08:42:56Z",
+        "source": "https://github.com/XaviFortes/VIctory-RDNA/pull/1"
+      }
+    ]
+  },
+  {
+    "project": "KLBF",
+    "repository": "PastiiJay/klbf-lab",
+    "branch": "refs/heads/main",
+    "revision": "cdee2671f5b677ac50a8df64ccb7f2a6dd91c6b2",
+    "latest_updated_pulls": [
+      {
+        "number": 184,
+        "head": "afa5e5dd31e83adb1726e493638ec2c6a9b25fb2",
+        "state": "open",
+        "updated": "2026-11-29T08:25:17Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/184"
+      },
+      {
+        "number": 187,
+        "head": "17f2bf36d0e4240e9da1d2331a3ff7982e3e8cd7",
+        "state": "open",
+        "updated": "2026-11-29T08:25:14Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/187"
+      },
+      {
+        "number": 167,
+        "head": "d7a268402fa09c848d21c0c3e22726c72808a223",
+        "state": "open",
+        "updated": "2026-11-29T08:25:00Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/167"
+      },
+      {
+        "number": 190,
+        "head": "bf931f392ef71019e8a8eb5b7e7f604bfbfd0d14",
+        "state": "open",
+        "updated": "2026-11-29T08:24:47Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/190"
+      },
+      {
+        "number": 14,
+        "head": "d18474523030d0bda09080b48dd52c3a197bead4",
+        "state": "open",
+        "updated": "2026-11-29T08:24:42Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/14"
+      },
+      {
+        "number": 232,
+        "head": "f40b58f192ab658ba49c2f889ade90aede3d8ab8",
+        "state": "open",
+        "updated": "2026-11-29T08:24:37Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/232"
+      },
+      {
+        "number": 239,
+        "head": "941d3b56ac98083b03007ea925ccf8d741b992aa",
+        "state": "open",
+        "updated": "2026-11-29T08:24:32Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/239"
+      },
+      {
+        "number": 240,
+        "head": "4cb26bfec396c684e7c05a4aeed2823b2d039bed",
+        "state": "open",
+        "updated": "2026-11-29T08:24:29Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/240"
+      },
+      {
+        "number": 242,
+        "head": "8a57666408bf87176b8a50a199dd4be0a504ea9c",
+        "state": "open",
+        "updated": "2026-11-29T08:24:26Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/242"
+      },
+      {
+        "number": 243,
+        "head": "f5c47ccf3151a672cf3b9e9607662ba6e32d5f32",
+        "state": "open",
+        "updated": "2026-11-29T08:24:24Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/243"
+      },
+      {
+        "number": 244,
+        "head": "31f0fa93e27f202d8b31d6b10bebc30c06475026",
+        "state": "open",
+        "updated": "2026-11-29T08:24:21Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/244"
+      },
+      {
+        "number": 241,
+        "head": "e602f71f22c629a936ba33211c3b49178972b0f8",
+        "state": "open",
+        "updated": "2026-11-29T06:52:24Z",
+        "source": "https://github.com/PastiiJay/klbf-lab/pull/241"
+      }
+    ]
+  },
+  {
+    "project": "altracing",
+    "repository": "whoalin1/victory-altracing",
+    "branch": "refs/heads/main",
+    "revision": "95e1ca80b56865b3bf2654f27c7550b05a8d54a9",
+    "latest_updated_pulls": []
+  },
+  {
+    "project": "FrameLab",
+    "repository": "5headsmartbtw/leonida-framelab",
+    "branch": "refs/heads/main",
+    "revision": "fbcb8a4a3fa376f1d3de5d36d61127d7f0ca3575",
+    "latest_updated_pulls": [
+      {
+        "number": 56,
+        "head": "dd9eb08cb61e303984b068513c8220acca92681e",
+        "state": "closed",
+        "updated": "2026-11-28T12:43:58Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/56"
+      },
+      {
+        "number": 44,
+        "head": "216c325ac6f4fb0e304a0370d21a334a261e9a2d",
+        "state": "closed",
+        "updated": "2026-11-28T12:30:33Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/44"
+      },
+      {
+        "number": 55,
+        "head": "f69b6958552852cc9a16957f4d4e62c4e230ff8c",
+        "state": "open",
+        "updated": "2026-11-28T11:47:42Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/55"
+      },
+      {
+        "number": 53,
+        "head": "1e67e0ddf9d00a082fd7dd70942af720d2aa721f",
+        "state": "closed",
+        "updated": "2026-11-28T11:46:36Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/53"
+      },
+      {
+        "number": 52,
+        "head": "8203be4ec8ebd879bda660aebfcc1fe655961801",
+        "state": "open",
+        "updated": "2026-11-27T22:17:56Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/52"
+      },
+      {
+        "number": 36,
+        "head": "73f9daed9d4e1e7d3a1ccc968bdd985031c3c8be",
+        "state": "closed",
+        "updated": "2026-11-27T20:07:46Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/36"
+      },
+      {
+        "number": 42,
+        "head": "804429b91cebdc60e134698dc7613827daa873cf",
+        "state": "closed",
+        "updated": "2026-11-27T08:53:57Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/42"
+      },
+      {
+        "number": 41,
+        "head": "f63a4fbcf85925493189203436ed5c136fb75a78",
+        "state": "closed",
+        "updated": "2026-11-27T07:15:37Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/41"
+      },
+      {
+        "number": 28,
+        "head": "fe93b6ee1ba41e87e7a6b87788a7bedab443e6e6",
+        "state": "closed",
+        "updated": "2026-11-27T07:10:36Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/28"
+      },
+      {
+        "number": 40,
+        "head": "a4001e6c2f89baf3d18f0c140a660c3d7e218dea",
+        "state": "closed",
+        "updated": "2026-11-26T23:24:02Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/40"
+      },
+      {
+        "number": 37,
+        "head": "c6388150d41e93b86449f95d508017780fa703f2",
+        "state": "closed",
+        "updated": "2026-11-26T23:14:31Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/37"
+      },
+      {
+        "number": 39,
+        "head": "5322a59424cc6acb971cd963e7268e62f18d3a03",
+        "state": "closed",
+        "updated": "2026-11-26T22:23:23Z",
+        "source": "https://github.com/5headsmartbtw/leonida-framelab/pull/39"
+      }
+    ]
+  },
+  {
+    "project": "VIctory",
+    "repository": "Marvisak/VIctory",
+    "branch": "refs/heads/main",
+    "revision": "63bcca43c6a00a758510398fa43096ce7e4f7df0",
+    "latest_updated_pulls": [
+      {
+        "number": 2633,
+        "head": "00a023481512edbf3ff1c22108aebbc772149e33",
+        "state": "open",
+        "updated": "2026-11-29T08:26:11Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/2633"
+      },
+      {
+        "number": 3706,
+        "head": "92b2f8392e2c2e21c18f6d78102a0d921d11c1c9",
+        "state": "open",
+        "updated": "2026-11-29T08:17:42Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3706"
+      },
+      {
+        "number": 2706,
+        "head": "6be5b71b1ade0230bbbb3d384f8c10a8aeace3bb",
+        "state": "open",
+        "updated": "2026-11-29T08:07:25Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/2706"
+      },
+      {
+        "number": 3676,
+        "head": "ef4224db1f6416b1dc8d411c954c3dc290c8d27b",
+        "state": "open",
+        "updated": "2026-11-29T08:00:38Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3676"
+      },
+      {
+        "number": 3677,
+        "head": "27bce30db2315f8c1ce4e7153e79d98710afdd53",
+        "state": "open",
+        "updated": "2026-11-29T08:00:37Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3677"
+      },
+      {
+        "number": 3683,
+        "head": "82f99f70e3c0a2fb5ef65f772a0fcb413f594c84",
+        "state": "open",
+        "updated": "2026-11-29T08:00:35Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3683"
+      },
+      {
+        "number": 3745,
+        "head": "a18b6db59c2ba3c84b5f3ac739176f960cc029dc",
+        "state": "open",
+        "updated": "2026-11-29T07:56:04Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3745"
+      },
+      {
+        "number": 3824,
+        "head": "abef8a6b7e5b55d790a1bc01755bcaf3322a0bc4",
+        "state": "open",
+        "updated": "2026-11-29T07:46:02Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3824"
+      },
+      {
+        "number": 3470,
+        "head": "eefa6c502207cf7bbc88a880e61e334058a2446a",
+        "state": "open",
+        "updated": "2026-11-29T07:32:41Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3470"
+      },
+      {
+        "number": 3042,
+        "head": "0c2def1a489a7fec7e9dbb75747f5cba6665b90c",
+        "state": "open",
+        "updated": "2026-11-29T07:27:57Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3042"
+      },
+      {
+        "number": 3409,
+        "head": "965d93823587932e8f40b152b8d4faab5f7a9c85",
+        "state": "open",
+        "updated": "2026-11-29T07:03:18Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/3409"
+      },
+      {
+        "number": 2054,
+        "head": "857f630861ab350ca45fadb1ba76ddb5c4aeb24e",
+        "state": "closed",
+        "updated": "2026-11-29T06:56:50Z",
+        "source": "https://github.com/Marvisak/VIctory/pull/2054"
+      }
+    ]
+  },
+  {
+    "project": "victory-fork",
+    "repository": "fxceless/victory-fork",
+    "branch": "refs/heads/main",
+    "revision": "368967f8fea2a982cea134c5a051b2afe7d9fc8f",
+    "latest_updated_pulls": [
+      {
+        "number": 1398,
+        "head": "5c36f597780b58cb4c276c4b772b313884270682",
+        "state": "open",
+        "updated": "2026-11-29T08:17:37Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1398"
+      },
+      {
+        "number": 1509,
+        "head": "7383d551eccb43d2a8f1df32f2e816dacb6aa2d1",
+        "state": "open",
+        "updated": "2026-11-29T07:08:38Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1509"
+      },
+      {
+        "number": 1525,
+        "head": "f7d3d0f251d85a733aa76b02401571680d47646f",
+        "state": "open",
+        "updated": "2026-11-29T06:24:28Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1525"
+      },
+      {
+        "number": 1503,
+        "head": "e0a774be62c4b678ec26252f1253049a3a379e99",
+        "state": "open",
+        "updated": "2026-11-29T06:08:51Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1503"
+      },
+      {
+        "number": 390,
+        "head": "c39b2602518eb36702888581150750ffe6e4eefe",
+        "state": "open",
+        "updated": "2026-11-29T05:52:13Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/390"
+      },
+      {
+        "number": 1507,
+        "head": "83879d2ef9f2e4deb274b63a7d1a076b0fce021b",
+        "state": "open",
+        "updated": "2026-11-29T04:59:17Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1507"
+      },
+      {
+        "number": 1506,
+        "head": "de6370a12b423fcab73291222cf19df63d7959e8",
+        "state": "open",
+        "updated": "2026-11-29T04:59:15Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1506"
+      },
+      {
+        "number": 1522,
+        "head": "2c75336ee59e824b77e99ee49862e3d39ae7732b",
+        "state": "open",
+        "updated": "2026-11-29T04:16:36Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1522"
+      },
+      {
+        "number": 1431,
+        "head": "7b78ca3b63da560a5000d5f43ad1bd090a157a83",
+        "state": "open",
+        "updated": "2026-11-29T04:07:23Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1431"
+      },
+      {
+        "number": 1429,
+        "head": "2e9330136439b52de5073d0d1eceef31c7759e75",
+        "state": "open",
+        "updated": "2026-11-29T04:07:23Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1429"
+      },
+      {
+        "number": 1523,
+        "head": "5da8564260e2294eb81601e4a94f8a5468224d0e",
+        "state": "open",
+        "updated": "2026-11-29T02:47:46Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/1523"
+      },
+      {
+        "number": 163,
+        "head": "80cabd3065748f3a82fa3cd96bf66eed33ce7909",
+        "state": "closed",
+        "updated": "2026-11-29T00:52:11Z",
+        "source": "https://github.com/fxceless/victory-fork/pull/163"
+      }
+    ]
+  },
+  {
+    "project": "Vesper",
+    "repository": "monte-alt/vesper",
+    "branch": "refs/heads/main",
+    "revision": "f8fa30f90bdfed25709259333b43b476fbd086d6",
+    "latest_updated_pulls": []
+  }
+]

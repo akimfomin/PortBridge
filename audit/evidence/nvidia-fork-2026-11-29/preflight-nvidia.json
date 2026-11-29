@@ -1,0 +1,82 @@
+[
+  {
+    "origin": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1561",
+    "checked_source": "https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1800",
+    "expected_in_radar": false,
+    "publication": {
+      "generated_at": "2026-11-29T07:22:04+00:00",
+      "age_seconds": 5240,
+      "age_state": "fresh"
+    },
+    "top": [],
+    "exit_code": 0
+  },
+  {
+    "origin": "https://github.com/LooperSalty/AnyXboxX/pull/577",
+    "checked_source": "https://github.com/TaynanGT/Vice-Tay/pull/395",
+    "expected_in_radar": false,
+    "publication": {
+      "generated_at": "2026-11-29T07:22:04+00:00",
+      "age_seconds": 5240,
+      "age_state": "fresh"
+    },
+    "top": [
+      {
+        "url": "https://github.com/fxceless/victory-fork/commit/9e907466c27001adf66c3f479412b15e093725b9",
+        "revision": "9e907466c27001adf66c3f479412b15e093725b9",
+        "basis": "reference",
+        "state": "suggested"
+      },
+      {
+        "url": "https://github.com/xcl-dev/xcl/pull/1006",
+        "revision": null,
+        "basis": "technical_signal",
+        "state": "suggested"
+      }
+    ],
+    "exit_code": 0
+  },
+  {
+    "origin": "https://github.com/LooperSalty/AnyXboxX/pull/574",
+    "checked_source": "https://github.com/PastiiJay/klbf-lab/pull/190",
+    "expected_in_radar": true,
+    "publication": {
+      "generated_at": "2026-11-29T07:22:04+00:00",
+      "age_seconds": 5247,
+      "age_state": "fresh"
+    },
+    "top": [
+      {
+        "url": "https://github.com/Marvisak/VIctory/pull/1526",
+        "revision": null,
+        "basis": "shared_mechanism",
+        "state": "suggested"
+      },
+      {
+        "url": "https://github.com/PastiiJay/klbf-lab/pull/190",
+        "revision": "bf931f392ef71019e8a8eb5b7e7f604bfbfd0d14",
+        "basis": "shared_mechanism",
+        "state": "suggested"
+      },
+      {
+        "url": "https://github.com/PastiiJay/klbf-lab/pull/59",
+        "revision": "7311cab076733171ad0b48402cde71c9448246ae",
+        "basis": "shared_mechanism",
+        "state": "suggested"
+      },
+      {
+        "url": "https://github.com/R0Y00/Xbox2Windows/pull/3030",
+        "revision": "5a5746dc4e036bcb6947d78e0785e4959d822b82",
+        "basis": "shared_mechanism",
+        "state": "suggested"
+      },
+      {
+        "url": "https://github.com/R0Y00/Xbox2Windows/pull/3031",
+        "revision": "67cc213fc2b54c86f0fe0eb7979c4bdfc76d513e",
+        "basis": "shared_mechanism",
+        "state": "suggested"
+      }
+    ],
+    "exit_code": 0
+  }
+]

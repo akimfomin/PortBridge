@@ -1,0 +1,15 @@
+{
+  "revision": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+  "parameters": [
+    "Build",
+    "Res",
+    "Dlss",
+    "FrameGen",
+    "FrameGenX",
+    "FgType",
+    "NoMenu",
+    "SeriesS"
+  ],
+  "parser_errors": 0,
+  "launcher_executed": false
+}

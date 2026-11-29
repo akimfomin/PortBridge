@@ -1,0 +1,506 @@
+{
+  "trustno1-coder/VIctory-NVIDIA/1561": {
+    "number": 1561,
+    "state": "open",
+    "merged": null,
+    "merge_commit_sha": "6b5b0a6a68159b27d366ef07f355dbedc7a82439",
+    "draft": false,
+    "updated_at": "2026-11-29T08:30:42Z",
+    "head": {
+      "sha": "c2ed6561ed02ce1382a7bc7b53f7e1b7b02f3985"
+    },
+    "base": {
+      "sha": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1887": {
+    "number": 1887,
+    "state": "open",
+    "merged": null,
+    "merge_commit_sha": "00d4dac912b6dc7d779b8bd9148a1bbba9e7b634",
+    "draft": false,
+    "updated_at": "2026-11-29T08:28:35Z",
+    "head": {
+      "sha": "1267309bcf7757ea6df4958b58bb484b33bffd3a"
+    },
+    "base": {
+      "sha": "0338ec6ceb80640109d58db83c4b0bde2ab54223",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1876": {
+    "number": 1876,
+    "state": "open",
+    "merged": null,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-29T08:28:34Z",
+    "head": {
+      "sha": "3c89f5d6ffd4246ea5c66ea4c5bd56c0fc41588f"
+    },
+    "base": {
+      "sha": "568c5e5d2b19f97a9e5562c0e6923581eb6fa360",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "TaynanGT/Vice-Tay/394": {
+    "number": 394,
+    "state": "closed",
+    "merged": false,
+    "merge_commit_sha": "443ac6442db7a1fa2559d1722a999842b5016b17",
+    "draft": false,
+    "updated_at": "2026-11-28T22:06:28Z",
+    "head": {
+      "sha": "2dd2738b5e976de7277a39ef3445e52a782ecf94"
+    },
+    "base": {
+      "sha": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "ref": "main",
+      "repo": {
+        "full_name": "TaynanGT/Vice-Tay"
+      }
+    }
+  },
+  "TaynanGT/Vice-Tay/428": {
+    "number": 428,
+    "state": "open",
+    "merged": null,
+    "merge_commit_sha": "7b763b26e00fb149de467a43931f93fed3944914",
+    "draft": false,
+    "updated_at": "2026-11-28T21:47:36Z",
+    "head": {
+      "sha": "85a3ebffa9eddc709d9c62f6db268bac02a7852a"
+    },
+    "base": {
+      "sha": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "ref": "main",
+      "repo": {
+        "full_name": "TaynanGT/Vice-Tay"
+      }
+    }
+  },
+  "TaynanGT/Vice-Tay/388": {
+    "number": 388,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "9f702381f67319508d73534e141bcee4d03ddb83",
+    "draft": false,
+    "updated_at": "2026-11-28T21:00:14Z",
+    "head": {
+      "sha": "0334d598083f7e8b1015c316f2b60485acbee4f4"
+    },
+    "base": {
+      "sha": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "ref": "main",
+      "repo": {
+        "full_name": "TaynanGT/Vice-Tay"
+      }
+    }
+  },
+  "LooperSalty/AnyXboxX/591": {
+    "number": 591,
+    "state": "open",
+    "merged": null,
+    "merge_commit_sha": "908ce98e0edea31d8dfaabb71355a7b53dc67708",
+    "draft": true,
+    "updated_at": "2026-11-28T22:55:33Z",
+    "head": {
+      "sha": "7329e82e4e6b022887eee55429b1a76a69678ef4"
+    },
+    "base": {
+      "sha": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "ref": "main",
+      "repo": {
+        "full_name": "LooperSalty/AnyXboxX"
+      }
+    }
+  },
+  "LooperSalty/AnyXboxX/590": {
+    "number": 590,
+    "state": "open",
+    "merged": null,
+    "merge_commit_sha": "a9311e3808cd501520f49d58ef3f2e2b3915941d",
+    "draft": false,
+    "updated_at": "2026-11-28T16:52:13Z",
+    "head": {
+      "sha": "13fd90fbb24358ac5e925112e79601c46bfa27ad"
+    },
+    "base": {
+      "sha": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "ref": "main",
+      "repo": {
+        "full_name": "LooperSalty/AnyXboxX"
+      }
+    }
+  },
+  "LooperSalty/AnyXboxX/577": {
+    "number": 577,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "1e120e646eed33d4069afe6f972fda474984f70d",
+    "draft": false,
+    "updated_at": "2026-11-28T15:22:24Z",
+    "head": {
+      "sha": "a22501bb03876d207ef15ff6e7561e38102fbd77"
+    },
+    "base": {
+      "sha": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "ref": "main",
+      "repo": {
+        "full_name": "LooperSalty/AnyXboxX"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1562": {
+    "number": 1562,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-29T08:11:49Z",
+    "head": {
+      "sha": "36321ad0a6379c893d7fe23ccbc75456351de7a0"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1794": {
+    "number": 1794,
+    "state": "closed",
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-29T01:22:28Z",
+    "head": {
+      "sha": "ab574d0873d2732ef48a27a0f2454ffb153f537f"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1759": {
+    "number": 1759,
+    "state": "closed",
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-29T01:24:39Z",
+    "head": {
+      "sha": "26d5f98fc2912574f4b9377c59260942b1990e6f"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1800": {
+    "number": 1800,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-29T00:45:26Z",
+    "head": {
+      "sha": "ddd4e4ac6e5706679a5df587102e2aee7103b04d"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1805": {
+    "number": 1805,
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "c146c120221088a4d2501f464a9e01b51a7ffc69",
+    "draft": false,
+    "updated_at": "2026-11-29T08:16:53Z",
+    "head": {
+      "sha": "a33b427ba6f524aeedff95d57741c555aac889b7"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1570": {
+    "number": 1570,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-29T08:28:17Z",
+    "head": {
+      "sha": "2c3af0f5734ff4d0d00a6d4bc13896738e17a58d"
+    },
+    "base": {
+      "sha": "e1f2eb60492d94dd0230606b453ba82b34e1b98d",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1739": {
+    "number": 1739,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-28T23:49:53Z",
+    "head": {
+      "sha": "e5fe5159e68adba109065a0826a7fa626cc1e422"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1791": {
+    "number": 1791,
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "9d35f86e8042a2b7292df7f44456c4f3956b22b9",
+    "draft": true,
+    "updated_at": "2026-11-29T08:16:53Z",
+    "head": {
+      "sha": "acda8cce5a9624d78a907fb8b869d55cb4b3bce9"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1549": {
+    "number": 1549,
+    "state": "closed",
+    "merged": false,
+    "merge_commit_sha": "ea3cd1a810824f02706f5477bc2276b59b910562",
+    "draft": false,
+    "updated_at": "2026-11-28T21:34:28Z",
+    "head": {
+      "sha": "b7c43265c77262b1dba2d1b3d5c361bf3b4aa765"
+    },
+    "base": {
+      "sha": "d4599073159082b0eba33c711ab25e2977ef3458",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1015": {
+    "number": 1015,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false,
+    "updated_at": "2026-11-28T20:26:06Z",
+    "head": {
+      "sha": "733320947fcf84aacde0a50e9fde96181f807f90"
+    },
+    "base": {
+      "sha": "923e38cc8c92cd1c42090076382138538f2bb487",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1017": {
+    "number": 1017,
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "327da4d0dd3f201ed71c4cb6cb48bdbe1ee809fc",
+    "draft": false,
+    "updated_at": "2026-11-29T08:16:58Z",
+    "head": {
+      "sha": "52a4c6f6f43b2d831084b072924c9da01ac896fe"
+    },
+    "base": {
+      "sha": "63b902fe1720a5188ee79d94a88c8de0470f6349",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1018": {
+    "number": 1018,
+    "state": "closed",
+    "merged": false,
+    "merge_commit_sha": "87afffc59a3f3d3c49b84beafd3f8cb8031a09d8",
+    "draft": false,
+    "updated_at": "2026-11-28T19:23:26Z",
+    "head": {
+      "sha": "c100068f09fd19e0be3f0d7452e2bec208d04444"
+    },
+    "base": {
+      "sha": "63b902fe1720a5188ee79d94a88c8de0470f6349",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "LooperSalty/AnyXboxX/574": {
+    "number": 574,
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+    "draft": false,
+    "updated_at": "2026-11-28T09:45:05Z",
+    "head": {
+      "sha": "3fa09cd0e3ddb145b20abbe6adbef14bce803dbf"
+    },
+    "base": {
+      "sha": "132da61504cc2c2d086796c468a8ace1759aba22",
+      "ref": "main",
+      "repo": {
+        "full_name": "LooperSalty/AnyXboxX"
+      }
+    }
+  },
+  "TaynanGT/Vice-Tay/381": {
+    "number": 381,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "f570e5a65311311beee0e3a87a09d31c70a8fb64",
+    "draft": false,
+    "updated_at": "2026-11-28T05:19:34Z",
+    "head": {
+      "sha": "8d5316c9b516f9fa34524a33cf7a2499d16524fd"
+    },
+    "base": {
+      "sha": "01482583726a74b1683a0fd9c41bb423c48cb760",
+      "ref": "main",
+      "repo": {
+        "full_name": "TaynanGT/Vice-Tay"
+      }
+    }
+  },
+  "TaynanGT/Vice-Tay/392": {
+    "number": 392,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "560cc95c499821c1b23efd06989240a9591ab8c5",
+    "draft": false,
+    "updated_at": "2026-11-28T18:38:15Z",
+    "head": {
+      "sha": "fb40506b57a894bce665a9873f863dd79d8bbf1c"
+    },
+    "base": {
+      "sha": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "ref": "main",
+      "repo": {
+        "full_name": "TaynanGT/Vice-Tay"
+      }
+    }
+  },
+  "TaynanGT/Vice-Tay/399": {
+    "number": 399,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "7b3d40ea0618ef51020ca2dd5e874ff570024077",
+    "draft": false,
+    "updated_at": "2026-11-28T06:38:15Z",
+    "head": {
+      "sha": "53b6463418f68fb8fbcf222b398d6919e5396b93"
+    },
+    "base": {
+      "sha": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "ref": "main",
+      "repo": {
+        "full_name": "TaynanGT/Vice-Tay"
+      }
+    }
+  },
+  "TaynanGT/Vice-Tay/395": {
+    "number": 395,
+    "state": "open",
+    "merged": false,
+    "merge_commit_sha": "211e584c8affda75208c57c0e1f379970a88670a",
+    "draft": false,
+    "updated_at": "2026-11-28T18:13:36Z",
+    "head": {
+      "sha": "9cacd3db587980cab77a878a4cdb375e0e848000"
+    },
+    "base": {
+      "sha": "fe7c6e52198f2070805ffafc4e55a7163291bad0",
+      "ref": "main",
+      "repo": {
+        "full_name": "TaynanGT/Vice-Tay"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1771": {
+    "number": 1771,
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "5b6d31ecbd5365fb41fe2660858a27858b1b78c5",
+    "draft": false,
+    "updated_at": "2026-11-29T08:16:54Z",
+    "head": {
+      "sha": "f0c5d597038d786dfe1b47272452e26a97d55c32"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  },
+  "trustno1-coder/VIctory-NVIDIA/1772": {
+    "number": 1772,
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "dd8ac7f5e020cf7607ee3d0ce6e652c838a66bf6",
+    "draft": false,
+    "updated_at": "2026-11-29T08:16:55Z",
+    "head": {
+      "sha": "3246d252405c0b5c580a1b0ff01bf977f9ef559a"
+    },
+    "base": {
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "ref": "main",
+      "repo": {
+        "full_name": "trustno1-coder/VIctory-NVIDIA"
+      }
+    }
+  }
+}

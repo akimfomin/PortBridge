@@ -1,0 +1,24 @@
+[
+  {
+    "test": "depth_probe_reads_the_copied_plane_layout",
+    "flags": [],
+    "exit": 0,
+    "terminal_receipt": [
+      "running 1 test",
+      "test replay::play::pixel::tests::depth_probe_reads_the_copied_plane_layout ... ok",
+      "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1046 filtered out; finished in 0.39s"
+    ]
+  },
+  {
+    "test": "depth_array_draw_keeps_the_first_slices_view",
+    "flags": [
+      "--ignored"
+    ],
+    "exit": 0,
+    "terminal_receipt": [
+      "running 1 test",
+      "test resource::tests::depth_array_draw_keeps_the_first_slices_view ... ok",
+      "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1046 filtered out; finished in 0.45s"
+    ]
+  }
+]
