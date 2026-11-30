@@ -35,6 +35,19 @@ class PublicSnapshotTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "size limit"):
                 snapshot("health", site={})
 
+    def test_people_manifest_allows_a_larger_bounded_snapshot(self):
+        at_limit = b'{"profiles":[]}'.ljust(32)
+        site = {"snapshots": {"people": "people-0123456789abcdef01234567.json"}}
+        with patch("portbridge.preflight.SNAPSHOT_LIMIT", 16), \
+                patch("portbridge.preflight.PEOPLE_SNAPSHOT_LIMIT", 32), \
+                patch("portbridge.preflight.build_opener") as opener:
+            opener.return_value.open.side_effect = [BytesIO(at_limit), BytesIO(at_limit + b" ")]
+            self.assertEqual(snapshot("people", site=site), {"profiles": []})
+            self.assertEqual(opener.return_value.open.call_args.args[0].full_url,
+                             "https://akimfomin.github.io/PortBridge/data/people-0123456789abcdef01234567.json")
+            with self.assertRaisesRegex(ValueError, "size limit"):
+                snapshot("people", site=site)
+
 class PreflightTest(CatalogFixture):
     def test_xcl_repo_move_keeps_exact_link_and_scope(self):
         legacy = "https://github.com/ivall/xcl/pull/1100"
