@@ -10,6 +10,7 @@ API_SYMBOL = re.compile(
     r"STATUS_ACCESS|SPV_ERROR|XAUDIO2_E)_[A-Z0-9_]{1,43}|VUID-[A-Za-z0-9_-]{1,59}|"
     r"(?:OpAtomic|OpGroupNonUniform)[A-Z][A-Za-z0-9]{0,46}|"
     r"ExecuteIndirect|DispatchMesh|DrawIndexedInstanced|CreateGraphicsPipelineState|"
+    r"(?:Build|Copy)RaytracingAccelerationStructure|EmitRaytracingAccelerationStructurePostbuildInfo|TraceRayInline|"
     r"0[xX](?:887[Aa]00[0-9a-fA-F]{2}|80070057|8007000[Ee]|80004005|[Cc]0000005))\b"
 )
 

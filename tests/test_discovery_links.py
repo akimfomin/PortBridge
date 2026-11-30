@@ -40,6 +40,14 @@ class DiscoveryLinkTests(CatalogFixture):
                ["irrelevant"] * 48 + ["vkqueuesubmit"]}}}
         self.assertEqual(subject(old), "vkqueuesubmit")
 
+    def test_packed_scene_structure_and_typed_copy_produce_actionable_subjects(self):
+        packed = metadata("", title="d3d12: expand the packed bottom-level structures a title ships")
+        self.assertEqual(subject(_item(packed, "pr", self.project, {})), "acceleration structure")
+        copy = metadata("Preserve alias order when calling CopyRaytracingAccelerationStructure.")
+        self.assertEqual(subject(_item(copy, "pr", self.project, {})), "copyraytracingaccelerationstructure")
+        unrelated = metadata("", title="Expand the packed asset structures a title ships")
+        self.assertEqual(subject(_item(unrelated, "pr", self.project, {})), "")
+
     def test_gpu_timing_subject_uses_one_lookup_from_a_plain_url(self):
         for entry in (
             metadata("", title="GPU_TIMING names commands under light DRED"),
