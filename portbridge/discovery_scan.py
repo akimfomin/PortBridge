@@ -84,6 +84,9 @@ def subject(observation):
         return "memory budget"
     if {"sparse", "tiles"} <= tokens:
         return "sparse binding"
+    if ({"bottom", "level", "packed"} <= tokens
+            and {"structure", "structures"} & tokens):
+        return "acceleration structure"
     # Multi-word mechanisms already retained by the GitHub normalizer can be
     # recovered from old rows without guessing a term from free-form prose.
     terms = metadata.get("terms")
