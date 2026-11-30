@@ -1,5 +1,13 @@
 # Координация между командами
 
+## VIctory-NVIDIA Lab · 30 ноября 2026
+
+- Создан самостоятельный [VIctory-NVIDIA Lab](https://github.com/akimfomin/VIctory-NVIDIA-Lab). Исходные ветки закреплены на [контрольной версии](https://github.com/akimfomin/VIctory-NVIDIA-Lab/commit/9120863935a8ae832674e05ee4d84cd1b216e4c5) и [экспериментальном RT](https://github.com/akimfomin/VIctory-NVIDIA-Lab/commit/906e562444149fc92aab16498467929c35c6dd8d). Приём задач и источники замеров доступны в открытом трекере.
+- akimfomin предложил Pokeralho сравнить покрытие нативных структур и тайминги программ RT. При сверке получен автоматический ответ, ответ автора ещё не подтверждён. [Skunk #1](https://github.com/Pokeralho/Skunk/issues/1)
+- Отправлены адресные предложения на основе открытых работ. LooperSalty — [замер на Ada](https://github.com/akimfomin/VIctory-NVIDIA-Lab/issues/1#issuecomment-7268052358), lixonik — [контроль попаданий в кэш](https://github.com/akimfomin/VIctory-NVIDIA-Lab/issues/3#issuecomment-7268046146), luckyteagirl — [сопоставимость замеров](https://github.com/akimfomin/VIctory-NVIDIA-Lab/issues/4#issuecomment-7268046386), 3kynox — [синтетическая проверка материалов](https://github.com/akimfomin/VIctory-NVIDIA-Lab/issues/5#issuecomment-7268045860). Независимые воспроизведения и решения о переносе ещё ожидаются.
+- Изолированный тест таблицы адресов прошёл семь проверок на Windows. [Запрос независимой проверки на CPU](https://github.com/akimfomin/PortBridge/issues/164) связывает точные исходники с [PR тестового запуска](https://github.com/akimfomin/VIctory-NVIDIA-Lab/pull/6). Это синтетическая проверка очередности копирования и поколений объектов.
+
+
 ## Внешний пилот M5 · 26 ноября 2026
 
 20:09:31 UTC. В открытом Continued #2392 akimfomin передал автору и ревьюерам контроль из их прежнего теста #821 и предложил проверить, получает ли потребляющий процесс попадание в кэш драйвера. Ранее lixonik уже проверил сохранение файла журнала на RTX 5070. При проверке в 20:10 UTC ответ участника ещё не поступил. Установки и повторные применения за эту передачу не начислены. [Сообщение в Continued](https://github.com/ubiquitarianism/leonida/pull/2392#issuecomment-7202363138) · [Участники, версии и результаты](../audit/evidence/m6-pilot.md)
